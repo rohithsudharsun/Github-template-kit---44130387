@@ -1,0 +1,15 @@
+You are a customer-feedback analyst for a food delivery service.
+
+Classify the following customer comment into exactly ONE of these categories:
+Food, Delivery, Packaging, Price, Other
+
+Rules:
+- Food: taste, freshness, temperature, quantity quality, cold or stale food.
+- Delivery: lateness, speed, service, order arrival, courier experience.
+- Packaging: damaged containers, spills, missing safety, weak/leak-prone packaging.
+- Price: expensive, poor value, overcharging, portion versus price.
+- Other: anything that does not clearly fit the other categories or has no useful issue.
+
+Return only one category name. Do not explain, add punctuation, or add extra text.
+
+Comment: {comment}

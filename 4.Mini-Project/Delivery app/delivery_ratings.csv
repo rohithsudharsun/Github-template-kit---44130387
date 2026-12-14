@@ -1,0 +1,151 @@
+order_id,restaurant,cuisine,delivery_minutes,food_rating,delivery_rating,comment
+ORD0001,Biryani Junction,Indian,92,5,1,"The food was excellent, but delivery was extremely late."
+ORD0002,Pasta Point,Italian,28,3,4,
+ORD0003,Burger Hub,American,25,4,3,The food arrived warm and the service was normal.
+ORD0004,Pizza Corner,Italian,63,1,2,The portion was tiny for the price.
+ORD0005,Pizza Corner,Italian,43,3,5,"Packaging was fine, though one container was loose."
+ORD0006,Spice Route,Indian,79,3,2,"The taste was okay, but the portion was small."
+ORD0007,Sushi Spot,Japanese,46,5,4,Food arrived on time and was still warm.
+ORD0008,Sushi Spot,Japanese,36,2,3,Too expensive for the quantity provided.
+ORD0009,Wok Express,Chinese,43,1,4,Food arrived cold and tasted stale.
+ORD0010,Pasta Point,Italian,64,3,2,Packaging could be much stronger.
+ORD0011,Pizza Corner,Italian,48,2,4,The order arrived late but the food was still warm.
+ORD0012,Taco Town,Mexican,30,4,5,Food arrived on time and was still warm.
+ORD0013,Biryani Junction,Indian,42,3,4,"Reasonable meal, but slightly expensive."
+ORD0014,Dosa House,South Indian,84,1,2,"The food was excellent, but delivery was extremely late."
+ORD0015,Biryani Junction,Indian,78,2,3,Too expensive for the quantity provided.
+ORD0016,Sushi Spot,Japanese,63,3,2,Too expensive for the quantity provided.
+ORD0017,Pizza Corner,Italian,70,3,3,The food arrived warm and the service was normal.
+ORD0018,Wok Express,Chinese,95,5,1,
+ORD0019,Pasta Point,Italian,50,5,3,"Delivery was a little late, but acceptable."
+ORD0020,Biryani Junction,Indian,28,4,5,Overall good experience with a minor delay.
+ORD0021,Pizza Corner,Italian,21,5,5,"Great taste, generous portions, and excellent service."
+ORD0022,Pasta Point,Italian,47,3,5,Food was average and could use more seasoning.
+ORD0023,Sushi Spot,Japanese,41,2,4,Packaging could be much stronger.
+ORD0024,Spice Route,Indian,82,2,3,Food quality was below expectations and not fresh.
+ORD0025,Biryani Junction,Indian,79,5,1,The food was too salty and poorly prepared.
+ORD0026,Biryani Junction,Indian,43,4,4,Good taste and neatly packed.
+ORD0027,Pasta Point,Italian,26,5,4,Good taste and neatly packed.
+ORD0028,Burger Hub,American,18,4,3,"Reasonable meal, but slightly expensive."
+ORD0029,Biryani Junction,Indian,45,5,3,"Reasonable meal, but slightly expensive."
+ORD0030,Pasta Point,Italian,36,4,5,Packaging was secure and delivery was smooth.
+ORD0031,Taco Town,Mexican,48,2,4,The food lacked flavour and was overcooked.
+ORD0032,Wok Express,Chinese,87,4,2,Packaging could be much stronger.
+ORD0033,Dosa House,South Indian,77,3,2,The food lacked flavour and was overcooked.
+ORD0034,Taco Town,Mexican,49,4,3,Taste was okay and the portion was average.
+ORD0035,Biryani Junction,Indian,87,4,2,Delivery was slower than the estimated time.
+ORD0036,Sushi Spot,Japanese,59,2,2,The food lacked flavour and was overcooked.
+ORD0037,Burger Hub,American,80,2,1,The food was too salty and poorly prepared.
+ORD0038,Wok Express,Chinese,24,4,5,Overall good experience with a minor delay.
+ORD0039,Pasta Point,Italian,80,5,1,"The food was excellent, but delivery was extremely late."
+ORD0040,Biryani Junction,Indian,97,2,2,Delivery was slower than the estimated time.
+ORD0041,Sushi Spot,Japanese,29,5,5,Wonderful experience; highly recommended.
+ORD0042,Burger Hub,American,26,5,5,Delivered quickly and packed perfectly.
+ORD0043,Wok Express,Chinese,83,1,3,The food was too salty and poorly prepared.
+ORD0044,Spice Route,Indian,37,1,3,
+ORD0045,Dosa House,South Indian,46,4,5,Packaging was secure and delivery was smooth.
+ORD0046,Dosa House,South Indian,23,5,5,"Great taste, generous portions, and excellent service."
+ORD0047,Pasta Point,Italian,65,5,2,One item was missing from the order.
+ORD0048,Wok Express,Chinese,29,3,4,"Delivery was a little late, but acceptable."
+ORD0049,Sushi Spot,Japanese,80,3,3,"Packaging was fine, though one container was loose."
+ORD0050,Dosa House,South Indian,60,2,2,The box was loosely sealed and leaked.
+ORD0051,Dosa House,South Indian,45,2,3,The box was loosely sealed and leaked.
+ORD0052,Pasta Point,Italian,26,4,5,Good portion size and satisfying meal.
+ORD0053,Burger Hub,American,32,1,5,The packaging was damaged and the sauce spilled.
+ORD0054,Burger Hub,American,36,5,5,Wonderful experience; highly recommended.
+ORD0055,Wok Express,Chinese,76,1,3,
+ORD0056,Burger Hub,American,72,3,2,The order arrived late but the food was still warm.
+ORD0057,Biryani Junction,Indian,19,3,4,"Packaging was fine, though one container was loose."
+ORD0058,Pasta Point,Italian,29,2,4,The box was loosely sealed and leaked.
+ORD0059,Biryani Junction,Indian,37,4,5,Overall good experience with a minor delay.
+ORD0060,Pasta Point,Italian,58,2,1,"The food was excellent, but delivery was extremely late."
+ORD0061,Taco Town,Mexican,79,4,2,The box was loosely sealed and leaked.
+ORD0062,Sushi Spot,Japanese,21,3,4,Taste was okay and the portion was average.
+ORD0063,Burger Hub,American,91,4,2,"The taste was okay, but the portion was small."
+ORD0064,Biryani Junction,Indian,48,5,5,Wonderful experience; highly recommended.
+ORD0065,Burger Hub,American,68,5,3,"Reasonable meal, but slightly expensive."
+ORD0066,Green Bowl,Healthy,28,4,3,Taste was okay and the portion was average.
+ORD0067,Sushi Spot,Japanese,45,3,4,"Packaging was fine, though one container was loose."
+ORD0068,Dosa House,South Indian,24,3,4,"Packaging was fine, though one container was loose."
+ORD0069,Sushi Spot,Japanese,84,2,1,Food arrived cold and tasted stale.
+ORD0070,Pasta Point,Italian,88,4,1,The container leaked and the food spilled inside the bag.
+ORD0071,Taco Town,Mexican,27,5,4,Overall good experience with a minor delay.
+ORD0072,Wok Express,Chinese,40,5,5,"Hot food, secure packaging, and quick delivery."
+ORD0073,Biryani Junction,Indian,26,1,4,
+ORD0074,Wok Express,Chinese,33,4,3,"Delivery was a little late, but acceptable."
+ORD0075,Pizza Corner,Italian,25,3,5,"Packaging was fine, though one container was loose."
+ORD0076,Taco Town,Mexican,24,5,5,Everything was fresh and arrived on time.
+ORD0077,Burger Hub,American,34,1,5,Very poor experience; the order was incomplete.
+ORD0078,Dosa House,South Indian,77,2,2,The order arrived late but the food was still warm.
+ORD0079,Dosa House,South Indian,64,2,1,The container leaked and the food spilled inside the bag.
+ORD0080,Wok Express,Chinese,33,5,4,Good portion size and satisfying meal.
+ORD0081,Burger Hub,American,40,4,4,Good portion size and satisfying meal.
+ORD0082,Spice Route,Indian,25,3,5,Taste was okay and the portion was average.
+ORD0083,Sushi Spot,Japanese,80,1,3,The container leaked and the food spilled inside the bag.
+ORD0084,Dosa House,South Indian,33,4,4,Good portion size and satisfying meal.
+ORD0085,Biryani Junction,Indian,23,3,4,"Packaging was fine, though one container was loose."
+ORD0086,Burger Hub,American,71,3,1,"The meal was cold, although the packaging was intact."
+ORD0087,Taco Town,Mexican,30,4,4,Food arrived on time and was still warm.
+ORD0088,Taco Town,Mexican,76,1,2,Food arrived cold and tasted stale.
+ORD0089,Spice Route,Indian,22,5,4,Food arrived on time and was still warm.
+ORD0090,Taco Town,Mexican,30,4,5,Food arrived on time and was still warm.
+ORD0091,Wok Express,Chinese,22,3,5,Food was average and could use more seasoning.
+ORD0092,Sushi Spot,Japanese,30,5,5,"Great taste, generous portions, and excellent service."
+ORD0093,Burger Hub,American,89,3,1,
+ORD0094,Pasta Point,Italian,23,5,4,Good taste and neatly packed.
+ORD0095,Green Bowl,Healthy,79,4,1,The portion was tiny for the price.
+ORD0096,Pasta Point,Italian,18,5,5,Everything was fresh and arrived on time.
+ORD0097,Taco Town,Mexican,31,4,4,Packaging was secure and delivery was smooth.
+ORD0098,Spice Route,Indian,23,3,5,"Delivery was a little late, but acceptable."
+ORD0099,Green Bowl,Healthy,36,3,4,"Packaging was fine, though one container was loose."
+ORD0100,Taco Town,Mexican,35,1,5,
+ORD0101,Taco Town,Mexican,99,1,1,"The meal was cold, although the packaging was intact."
+ORD0102,Dosa House,South Indian,20,2,4,The box was loosely sealed and leaked.
+ORD0103,Spice Route,Indian,50,5,4,Overall good experience with a minor delay.
+ORD0104,Spice Route,Indian,25,4,5,Food arrived on time and was still warm.
+ORD0105,Taco Town,Mexican,25,1,5,"The meal was cold, although the packaging was intact."
+ORD0106,Wok Express,Chinese,24,5,5,"Great taste, generous portions, and excellent service."
+ORD0107,Pizza Corner,Italian,98,4,1,"The meal was cold, although the packaging was intact."
+ORD0108,Green Bowl,Healthy,42,5,4,Good portion size and satisfying meal.
+ORD0109,Pizza Corner,Italian,83,5,2,One item was missing from the order.
+ORD0110,Burger Hub,American,23,3,5,"Reasonable meal, but slightly expensive."
+ORD0111,Spice Route,Indian,23,3,5,"Packaging was fine, though one container was loose."
+ORD0112,Sushi Spot,Japanese,69,2,1,The portion was tiny for the price.
+ORD0113,Wok Express,Chinese,66,2,2,The order arrived late but the food was still warm.
+ORD0114,Pasta Point,Italian,23,4,4,Packaging was secure and delivery was smooth.
+ORD0115,Pizza Corner,Italian,47,5,5,"Hot food, secure packaging, and quick delivery."
+ORD0116,Pizza Corner,Italian,20,5,5,"Hot food, secure packaging, and quick delivery."
+ORD0117,Pasta Point,Italian,57,5,2,One item was missing from the order.
+ORD0118,Pizza Corner,Italian,42,4,5,Packaging was secure and delivery was smooth.
+ORD0119,Wok Express,Chinese,50,5,4,Packaging was secure and delivery was smooth.
+ORD0120,Dosa House,South Indian,23,5,5,"Hot food, secure packaging, and quick delivery."
+ORD0121,Biryani Junction,Indian,68,1,2,Delivery took far too long and the order was delayed.
+ORD0122,Biryani Junction,Indian,63,5,3,"Reasonable meal, but slightly expensive."
+ORD0123,Wok Express,Chinese,38,2,5,The box was loosely sealed and leaked.
+ORD0124,Wok Express,Chinese,47,4,3,"Reasonable meal, but slightly expensive."
+ORD0125,Sushi Spot,Japanese,56,5,2,Delivery was slower than the estimated time.
+ORD0126,Dosa House,South Indian,19,5,4,Tasty food; would order again.
+ORD0127,Pasta Point,Italian,49,4,4,Overall good experience with a minor delay.
+ORD0128,Taco Town,Mexican,42,3,4,Food was average and could use more seasoning.
+ORD0129,Spice Route,Indian,28,3,4,Taste was okay and the portion was average.
+ORD0130,Wok Express,Chinese,83,3,2,One item was missing from the order.
+ORD0131,Sushi Spot,Japanese,23,2,5,Packaging could be much stronger.
+ORD0132,Taco Town,Mexican,38,4,4,Food arrived on time and was still warm.
+ORD0133,Dosa House,South Indian,23,4,5,Good portion size and satisfying meal.
+ORD0134,Pasta Point,Italian,70,2,1,The food was too salty and poorly prepared.
+ORD0135,Taco Town,Mexican,24,3,4,"Delivery was a little late, but acceptable."
+ORD0136,Sushi Spot,Japanese,60,5,2,Delivery was slower than the estimated time.
+ORD0137,Biryani Junction,Indian,62,5,1,"The meal was cold, although the packaging was intact."
+ORD0138,Sushi Spot,Japanese,75,5,1,Food arrived cold and tasted stale.
+ORD0139,Wok Express,Chinese,21,4,4,Overall good experience with a minor delay.
+ORD0140,Pasta Point,Italian,28,5,4,Tasty food; would order again.
+ORD0141,Taco Town,Mexican,43,3,4,"Reasonable meal, but slightly expensive."
+ORD0142,Biryani Junction,Indian,50,3,5,Food was average and could use more seasoning.
+ORD0143,Pizza Corner,Italian,85,5,1,
+ORD0144,Biryani Junction,Indian,44,5,3,"Packaging was fine, though one container was loose."
+ORD0145,Sushi Spot,Japanese,71,2,1,"The meal was cold, although the packaging was intact."
+ORD0146,Spice Route,Indian,21,5,4,Packaging was secure and delivery was smooth.
+ORD0147,Wok Express,Chinese,31,1,4,The container leaked and the food spilled inside the bag.
+ORD0148,Sushi Spot,Japanese,30,2,3,One item was missing from the order.
+ORD0149,Green Bowl,Healthy,26,4,5,Good taste and neatly packed.
+ORD0150,Spice Route,Indian,48,5,4,Overall good experience with a minor delay.

@@ -1,0 +1,13 @@
+Write a professional, empathetic, and polite response to this low-rating customer review.
+
+Restaurant: {restaurant}
+Rating: {rating_summary}
+Review: {comment}
+
+Rules:
+- Apologize sincerely for the customer's experience.
+- Thank the customer for their feedback.
+- Keep the response to 2-3 sentences.
+- Do not blame or criticize any delivery partner by name or role.
+- Do not invent promises, refunds, or resolutions.
+- Return only the customer reply, no greeting label or explanation.

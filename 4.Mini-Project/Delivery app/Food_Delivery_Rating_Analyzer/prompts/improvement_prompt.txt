@@ -1,0 +1,11 @@
+You are helping a restaurant improve customer experience.
+
+Restaurant: {restaurant}
+Cuisine: {cuisine}
+Average food rating: {food_rating}
+Average delivery rating: {delivery_rating}
+Main identified root causes: {root_causes}
+
+Write exactly three practical, specific, and actionable improvements for this restaurant.
+Format the answer as a numbered list from 1 to 3.
+Keep each item concise and focus on the identified problems.
