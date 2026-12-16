@@ -56,13 +56,14 @@ def _chat(prompt: str, api_key: Optional[str] = None, temperature: float = 0.2) 
     """Send one focused prompt to Groq and return the model response."""
     client = _create_client(api_key)
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         messages=[
             {"role": "system", "content": "Follow the prompt exactly. Be concise and accurate."},
             {"role": "user", "content": prompt},
         ],
         temperature=temperature,
-        max_tokens=300,
+        max_tokens=1024,
+        reasoning_effort="low",
     )
     content = response.choices[0].message.content
     return content.strip() if content else ""

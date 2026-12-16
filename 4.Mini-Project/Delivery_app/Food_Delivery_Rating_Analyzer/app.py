@@ -202,24 +202,16 @@ with left_chart:
     ).reset_index()
 
     fig_ratings = px.bar(
-    rating_counts,
-    x="index",
-    y="count",
-    color="rating_type",
-    barmode="group",
-    title="Food vs. Delivery Ratings",
-    labels={
-        "index": "Rating",
-        "count": "Number of Orders",
-        "rating_type": "Rating Type"
-    }
-)
-
-fig_ratings.update_layout(
-    xaxis=dict(dtick=1)
-)
-
-st.plotly_chart(fig_ratings, use_container_width=True)
+        rating_counts,
+        x="index",
+        y="count",
+        color="rating_type",
+        barmode="group",
+        title="Food vs. Delivery Ratings",
+        labels={"index": "Rating", "count": "Number of Orders", "rating_type": "Rating Type"},
+    )
+    fig_ratings.update_layout(xaxis=dict(dtick=1))
+    st.plotly_chart(fig_ratings, use_container_width=True)
 
 with right_chart:
     st.subheader("Delivery Time vs. Delivery Rating")
