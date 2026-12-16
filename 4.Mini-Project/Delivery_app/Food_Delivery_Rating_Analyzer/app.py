@@ -34,6 +34,9 @@ def load_csv(file_or_path) -> pd.DataFrame:
     """Load a CSV from an uploaded file or local path."""
     return pd.read_csv(file_or_path)
 
+@st.cache_data(show_spinner=False)
+def cached_classify(comment):
+    return groq_service.classify_comment(comment)
 
 def clean_and_validate(raw_df: pd.DataFrame):
     """Validate required columns and clean data used by the dashboard."""
@@ -257,10 +260,10 @@ if st.button("Run AI Root Cause Analysis", type="primary"):
             progress = st.progress(0, text="Analyzing low-rating comments...")
             for index, (_, row) in enumerate(low_rating_rows.iterrows(), start=1):
                 try:
-                    category = groq_service.classify_comment(row["comment"])
+                    category = cached_classify(row["comment"])
                 except Exception as exc:
                     st.error(str(exc))
-                    category = "Other"
+                    break
 
                 classified_row = row.to_dict()
                 classified_row["root_cause"] = category
